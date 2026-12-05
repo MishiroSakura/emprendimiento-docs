@@ -9,6 +9,10 @@ theme:
 nav:
   - Inicio: index.md
   - "Ejemplo: RAG interno": ejemplo-rag-interno.md
+  - "Ejemplo: automatización con agentes": ejemplo-automatizacion-agentes.md
+
+extra_css:
+  - extra.css
 
 markdown_extensions:
   - tables
