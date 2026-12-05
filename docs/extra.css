@@ -8,3 +8,9 @@
 .wy-table-responsive {
   overflow: visible;
 }
+
+/* Capturas de pantalla con un borde suave, para separarlas del fondo */
+.rst-content img {
+  border: 1px solid #e1e4e5;
+  border-radius: 6px;
+}
