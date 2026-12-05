@@ -8,6 +8,7 @@ theme:
 
 nav:
   - Inicio: index.md
+  - "Ejemplo: RAG interno": ejemplo-rag-interno.md
 
 markdown_extensions:
   - tables
