@@ -1,0 +1,10 @@
+/* Las tablas del tema readthedocs no cortan el texto: esto hace que las celdas
+   largas pasen a la línea siguiente en lugar de salirse de la pantalla. */
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+  white-space: normal;
+  vertical-align: top;
+}
+.wy-table-responsive {
+  overflow: visible;
+}
