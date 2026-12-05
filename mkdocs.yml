@@ -10,6 +10,8 @@ nav:
   - Inicio: index.md
   - "Ejemplo: RAG interno": ejemplo-rag-interno.md
   - "Ejemplo: automatización con agentes": ejemplo-automatizacion-agentes.md
+  - "Ejemplo: datos para pymes": ejemplo-datos-pymes.md
+  - "Ejemplo: desarrollo a medida": ejemplo-desarrollo-a-medida.md
 
 extra_css:
   - extra.css
