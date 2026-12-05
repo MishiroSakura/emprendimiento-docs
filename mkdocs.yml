@@ -1,0 +1,15 @@
+site_name: Emprendimiento de desarrollo, datos e IA
+site_description: Plan de negocio para un emprendimiento de apps, webs, análisis de datos y RAG para empresas
+docs_dir: docs
+
+theme:
+  name: readthedocs
+  locale: es
+
+nav:
+  - Inicio: index.md
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
